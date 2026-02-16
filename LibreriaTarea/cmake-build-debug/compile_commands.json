@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\LibreriaTarea.dir\\main.cpp.obj -c C:\\Users\\User\\CLionProjects\\LibreriaTarea\\main.cpp",
+  "file": "C:/Users/User/CLionProjects/LibreriaTarea/main.cpp",
+  "output": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug/CMakeFiles/LibreriaTarea.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\LibreriaTarea.dir\\Material.cpp.obj -c C:\\Users\\User\\CLionProjects\\LibreriaTarea\\Material.cpp",
+  "file": "C:/Users/User/CLionProjects/LibreriaTarea/Material.cpp",
+  "output": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug/CMakeFiles/LibreriaTarea.dir/Material.cpp.obj"
+},
+{
+  "directory": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug",
+  "command": "C:\\PROGRA~1\\JETBRA~1\\CLION2~1.2\\bin\\mingw\\bin\\G__~1.EXE -g -std=gnu++20 -fdiagnostics-color=always -o CMakeFiles\\LibreriaTarea.dir\\Libro.cpp.obj -c C:\\Users\\User\\CLionProjects\\LibreriaTarea\\Libro.cpp",
+  "file": "C:/Users/User/CLionProjects/LibreriaTarea/Libro.cpp",
+  "output": "C:/Users/User/CLionProjects/LibreriaTarea/cmake-build-debug/CMakeFiles/LibreriaTarea.dir/Libro.cpp.obj"
+}
+]
